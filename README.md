@@ -61,11 +61,8 @@ Dataset/Garbage classification/Garbage classification/<class_name>/*.jpg
 ├── models/
 │   ├── best_model.keras        # Selected model used by the app
 │   ├── best_model_info.json    # Metrics of the selected model
-│   ├── class_names.json        # Class label order
-│   ├── best_mobilenet_stage1.keras
-│   ├── best_mobilenet_finetuned.keras
-│   ├── final_mobilenet.keras
-│   └── final_cnn.keras
+│   └── class_names.json        # Class label order
+│   
 └── reports/
     ├── train.csv / validation.csv / test.csv
     ├── model_comparison.csv
