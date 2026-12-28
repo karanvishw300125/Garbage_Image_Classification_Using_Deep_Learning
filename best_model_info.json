@@ -1,8 +1,0 @@
-{
-    "best_model": "MobileNetV2 Fine Tuned",
-    "selection_metric": "Macro F1 Score",
-    "test_accuracy": 0.868421052631579,
-    "test_precision": 0.8854277023845559,
-    "test_recall": 0.8196423598580478,
-    "test_f1_score": 0.839700660217738
-}
